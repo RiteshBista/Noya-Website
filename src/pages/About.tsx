@@ -122,7 +122,7 @@ export default function About() {
           NOYA is a restored heritage home in Gairidhara, Kathmandu, whose character emerges from the meeting of old architecture and an unusually personal design vision.
         </p>
         <p>
-          Its foundations lie in history. Its present identity belongs to Santosh Bahadur Shah, the man who imagined its transformation and guided its restoration from the earliest plans to the finishing touches that give every room its individuality.
+          Its foundations lie in history. Its present identity belongs to Mr. Santosh Bahadur Shah, the man who imagined its transformation and guided its restoration from the earliest plans to the finishing touches that give every room its individuality.
         </p>
         <p>
           The house was not conceived around a predetermined hotel aesthetic. Instead, its existing architecture became the starting point for a larger idea: a place where the history of the building, the beauty of collected objects, and the experience of hospitality could exist as one.
@@ -165,7 +165,7 @@ export default function About() {
             {/* On desktop the image follows the height of this copy and link. */}
             <div className="max-w-[37.5rem] lg:max-w-[46rem] [&>p]:text-body lg:[&>p]:text-base lg:[&>p]:leading-[1.55] [&>p]:text-[var(--color-text-secondary)] [&>p+p]:mt-4 lg:[&>p+p]:mt-2">
               <p>
-                Santosh Bahadur Shah approaches the house with the curiosity of a collector and the sensibility of someone who understands that the smallest detail can change the character of an entire room.
+                Mr. Santosh Bahadur Shah approaches the house with the curiosity of a collector and the sensibility of someone who understands that the smallest detail can change the character of an entire room.
               </p>
               <p>
                 London-educated and internationally experienced in business, he developed an appreciation for art, history, and cultural heritage that extends beyond the acquisition of beautiful things. His interest lies in their context: the stories objects carry, the craftsmanship they preserve, and the way they connect one period to another.

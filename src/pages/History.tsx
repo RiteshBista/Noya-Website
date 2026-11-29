@@ -14,7 +14,7 @@ export default function History() {
     <>
       <Seo
         title="The History of NOYA | Restoring a Heritage House in Kathmandu"
-        description="Discover the story of NOYA's historic Kathmandu house, its mid-18th-century roots, later Neoclassical character, earthquake restoration, and rebirth under Santosh Bahadur Shah."
+        description="Discover the story of NOYA's historic Kathmandu house, its mid-18th-century roots, later Neoclassical character, earthquake restoration, and rebirth under Mr. Santosh Bahadur Shah."
         path="/history"
         structuredData={{
           "@context": "https://schema.org",
@@ -110,7 +110,7 @@ export default function History() {
               The house endured as the city around it changed. It witnessed the transformation of Kathmandu from a historic royal capital into a growing modern city, and it survived a devastating earthquake that left its own mark on the building.
             </p>
             <p className="mt-4 text-left text-body text-[var(--color-text-secondary)]">
-              Its present chapter began when Santosh Bahadur Shah recognised what the house could become. His own story is told on the{" "}
+              Its present chapter began when Mr. Santosh Bahadur Shah recognised what the house could become. His own story is told on the{" "}
               <Link to="/about#founder" className="text-[var(--color-text)] underline underline-offset-4 hover:text-[var(--color-primary)] transition-colors">
                 About
               </Link>{" "}

@@ -134,7 +134,7 @@ export default function Art() {
               The art at NOYA begins with the eye of its founder.
             </p>
             <p className="mt-4 text-left text-body text-[var(--color-text-secondary)]">
-              Santosh Bahadur Shah has spent years developing a personal collection of paintings, photographs, antiques, furniture, and decorative objects. Each piece reflects an interest in beauty, craftsmanship, history, or the quiet distinction that makes an object worth keeping.
+              Mr. Santosh Bahadur Shah has spent years developing a personal collection of paintings, photographs, antiques, furniture, and decorative objects. Each piece reflects an interest in beauty, craftsmanship, history, or the quiet distinction that makes an object worth keeping.
             </p>
             <p className="mt-4 text-left text-body text-[var(--color-text-secondary)]">
               At NOYA, the collection is not separated from the experience of the house. It is woven into it.

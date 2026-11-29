@@ -1,4 +1,4 @@
-import { roomCover, roomPhotos } from "./rooms";
+import { breakfastNote, roomCover, roomPhotos } from "./rooms";
 import archivalNoyaCourtyard from "../assets/archival-noya-courtyard.jpg";
 import ameyaCraftedImage from "../assets/crafted.webp";
 
@@ -95,7 +95,7 @@ export const restorationSteps = [
 export const archivalFeature = {
   eyebrow: "From the Archives",
   title: "Before the Name, Before the New Life",
-  body: "A feature in Yatra magazine on Kathmandu's palaces turned hotels gave this Gairidhara house a short entry. It noted that visiting Rana dignitaries had been hosted here in the 1980s, that Santosh Bahadur Shah came across the property “run-down,” and that over two years he renovated the original building and added extensions in the same Rana style.",
+  body: "A feature in Yatra magazine on Kathmandu's palaces turned hotels gave this Gairidhara house a short entry. It noted that visiting Rana dignitaries had been hosted here in the 1980s, that Mr. Santosh Bahadur Shah came across the property “run-down,” and that over two years he renovated the original building and added extensions in the same Rana style.",
   source: "Yatra magazine, “Palace Turned Hotels,” p.29, by Ankita Jain",
   // The November 2019 issue of Yatra (Buddha Air's in-flight magazine) as
   // a PDF on Buddha Air's site; the article is on page 29.
@@ -105,10 +105,10 @@ export const archivalFeature = {
 };
 
 export const founder = {
-  name: "Santosh Bahadur Shah",
+  name: "Mr. Santosh Bahadur Shah",
   role: "Founder",
   intro:
-    "Before NOYA, Santosh Bahadur Shah was a London-based commodities trader who founded a UK company trading in Nepali tea and coffee. He travelled Europe to promote it, sampling afternoon tea traditions from Fortnum & Mason to the Kensington Gardens Hotel along the way.",
+    "Before NOYA, Mr. Santosh Bahadur Shah was a London-based commodities trader who founded a UK company trading in Nepali tea and coffee. He travelled Europe to promote it, sampling afternoon tea traditions from Fortnum & Mason to the Kensington Gardens Hotel along the way.",
   vision:
     "He returned to Nepal to open NOYA as a way of bringing that ritual home: a place to introduce afternoon tea culture to Kathmandu residents and visitors alike, inside a house already carrying centuries of its own history.",
   quote:
@@ -436,7 +436,7 @@ export const stayTiers = [
       "Queen bed, garden-facing windows",
       "Original porcelain lamp fittings",
       "En-suite stone bathroom",
-      "Breakfast in the courtyard",
+      breakfastNote,
     ],
     highlighted: false,
   },
@@ -449,7 +449,7 @@ export const stayTiers = [
       "King bed, private sitting nook",
       "Thangka-hung reading corner",
       "En-suite stone bathroom",
-      "Breakfast in the courtyard",
+      breakfastNote,
       "Late checkout, subject to availability",
     ],
     highlighted: true,
@@ -463,12 +463,15 @@ export const stayTiers = [
       "King bed, separate sitting room",
       "Private balcony over the courtyard",
       "En-suite stone bathroom, deep tub",
-      "Breakfast in the courtyard",
+      breakfastNote,
       "Priority reservations for dinners",
     ],
     highlighted: false,
   },
 ];
+
+export const petPolicy =
+  "Pets are welcome on hotel premises but are not permitted inside guest rooms. All pets must remain on a leash at all times.";
 
 export const faqs = [
   {
@@ -481,7 +484,7 @@ export const faqs = [
   },
   {
     q: "Is breakfast included?",
-    a: "Yes, for all rooms. Breakfast is served in the courtyard in fair weather, and in the drawing room otherwise.",
+    a: `${breakfastNote} Breakfast is served in the courtyard in fair weather, and in the drawing room otherwise.`,
   },
   {
     q: "Do you host events?",
@@ -493,7 +496,7 @@ export const faqs = [
   },
   {
     q: "Do you allow pets?",
-    a: "Small, well-behaved pets are welcome in the Bay Room and Suite by prior arrangement. Please mention this when you enquire.",
+    a: petPolicy,
   },
   {
     q: "Is there parking?",
@@ -954,7 +957,7 @@ export const beirut = {
   name: "Beirut",
   category: "Lebanese Cuisine",
   tagline: "Lebanese cuisine, inside the NOYA building.",
-  hours: "Open daily, 12–9pm",
+  hours: "Opening Hours: 12:00 PM – 9:30 PM | Last Food Order: 9:00 PM.",
   description:
     "Beirut brings Levantine cooking to Gairidhara: mezze built for sharing, dishes from an open kitchen, and a room that doesn't rush a meal.",
   experience:
@@ -1032,7 +1035,7 @@ export const pageSeo: Record<string, PageSeo> = {
   home: {
     title: "NOYA | Luxury Heritage Boutique Hotel in Kathmandu, Nepal",
     description:
-      "Discover NOYA, a restored heritage boutique hotel in Gairidhara, Kathmandu, conceived by Santosh Bahadur Shah. Experience art, antiques, intimate luxury, and the cultural soul of Nepal.",
+      "Discover NOYA, a restored heritage boutique hotel in Gairidhara, Kathmandu, conceived by Mr. Santosh Bahadur Shah. Experience art, antiques, intimate luxury, and the cultural soul of Nepal.",
     path: "/",
   },
   discover: {
@@ -1044,7 +1047,7 @@ export const pageSeo: Record<string, PageSeo> = {
   about: {
     title: "About NOYA | A Distinctive Heritage Hotel in Kathmandu",
     description:
-      "Meet the vision behind NOYA, a historic Kathmandu home restored and individually designed by Santosh Bahadur Shah, bringing together personal art collections, antiques, and intimate hospitality.",
+      "Meet the vision behind NOYA, a historic Kathmandu home restored and individually designed by Mr. Santosh Bahadur Shah, bringing together personal art collections, antiques, and intimate hospitality.",
     path: "/about",
   },
   hotel: {

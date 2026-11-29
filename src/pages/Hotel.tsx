@@ -6,6 +6,7 @@ import ArrowLink from "../components/ArrowLink";
 import ReserveCta from "../components/ReserveCta";
 import Reveal from "../components/Reveal";
 import { beirut, pageSeo } from "../data/site";
+import { breakfastNote } from "../data/rooms";
 import architecturePhoto from "../assets/geraniums-passage-path.jpg";
 
 import ResponsiveImage from "../components/ResponsiveImage";
@@ -68,8 +69,8 @@ export default function Hotel() {
             </h2>
             <p className="mt-6 text-body text-[var(--color-text-secondary)] max-w-md">
               NOYA is a single property: a Neoclassical home restored around a central courtyard
-              in Gairidhara, Kathmandu. Six rooms, breakfast included, and {beirut.name} occupying
-              its own space inside the building.
+              in Gairidhara, Kathmandu. The house has six rooms, and {beirut.name} occupies
+              its own space inside the building. {breakfastNote}
             </p>
           </div>
         </div>
