@@ -51,7 +51,7 @@ export default function Restaurant() {
           experience shaped by the pleasure of discovering something unexpected.
         </p>
         <p>
-          {beirut.description} {beirut.hours}.
+          {beirut.description} {beirut.hours}
         </p>
       </EditorialIntro>
 

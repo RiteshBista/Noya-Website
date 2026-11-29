@@ -11,6 +11,7 @@ import Seo from "../components/Seo";
 import ArrowLink from "../components/ArrowLink";
 import { roomCover } from "../data/rooms";
 import { beirut, pageSeo } from "../data/site";
+import { breakfastNote } from "../data/rooms";
 import restorationBrickRubble from "../assets/restoration-brick-rubble.jpg";
 
 import ResponsiveImage from "../components/ResponsiveImage";
@@ -41,7 +42,7 @@ export default function Home() {
         cta={{ label: "About NOYA", href: "/about" }}
       >
         <p className="mt-4 text-body text-[var(--color-text-secondary)] max-w-md">
-          Tucked away in Gairidhara, Kathmandu, NOYA is a historic home brought into a new chapter through the imagination, taste, and meticulous vision of Santosh Bahadur Shah. Rooted in the architectural character of an 18th-century house, it brings together heritage, art, antiques, and contemporary hospitality in a setting that feels deeply personal.
+          Tucked away in Gairidhara, Kathmandu, NOYA is a historic home brought into a new chapter through the imagination, taste, and meticulous vision of Mr. Santosh Bahadur Shah. Rooted in the architectural character of an 18th-century house, it brings together heritage, art, antiques, and contemporary hospitality in a setting that feels deeply personal.
         </p>
         <p className="mt-4 text-body text-[var(--color-text-secondary)] max-w-md">
           NOYA is neither a conventional luxury hotel nor a gallery arranged for display.
@@ -152,7 +153,7 @@ export default function Home() {
           </div>
           <div className="lg:col-span-7 lg:border-l lg:border-[var(--color-divider)] lg:pl-16 max-w-[44rem]">
             <p className="text-body text-pretty text-[var(--color-text-secondary)]">
-              NOYA began with Santosh Bahadur Shah's belief that a historic house could become something more than a building restored to its former condition. It could become an experience, an expression of taste, and a meeting place for art, history, culture, and hospitality.
+              NOYA began with Mr. Santosh Bahadur Shah's belief that a historic house could become something more than a building restored to its former condition. It could become an experience, an expression of taste, and a meeting place for art, history, culture, and hospitality.
             </p>
             <p className="mt-4 text-body text-pretty text-[var(--color-text-secondary)]">
               London-educated and shaped by an international business career, Santosh brings to NOYA a sensibility informed by his understanding of art and history, his appreciation of heritage, and his enduring interest in the cultural traditions of Nepal.
@@ -208,7 +209,7 @@ export default function Home() {
               Some names describe a place. Others express an aspiration.
             </p>
             <p className="mt-4 text-body text-[var(--color-text-secondary)]">
-              NOYA is a name imagined by Santosh Bahadur Shah, inspired by a Hebrew word that he associates with new life, renewal, and the promise of becoming. It speaks to the house's own journey: an old structure restored, reimagined, and given a new purpose without surrendering its history.
+              NOYA is a name imagined by Mr. Santosh Bahadur Shah, inspired by a Hebrew word that he associates with new life, renewal, and the promise of becoming. It speaks to the house's own journey: an old structure restored, reimagined, and given a new purpose without surrendering its history.
             </p>
             <p className="mt-4 text-body text-[var(--color-text-secondary)]">
               There is a further idea within the name—a sense of feminine beauty, grace, and the timeless allure of a goddess. It is a poetic expression of the balance NOYA seeks to embody: strength and delicacy, permanence and change, heritage and reinvention.
@@ -239,7 +240,7 @@ export default function Home() {
         id="rooms-preview"
         eyebrow="Rooms"
         title="Six Rooms, Six Individual Expressions"
-        body="Six individual rooms. A courtyard with its own quiet rhythm. A collection that rewards a second look. And a house that continues to evolve. Breakfast is included."
+        body={`Six individual rooms. A courtyard with its own quiet rhythm. A collection that rewards a second look. And a house that continues to evolve. ${breakfastNote}`}
         image={roomCover("bay-room").src}
         imageAlt={roomCover("bay-room").alt}
         cta={{ label: "Discover the Rooms", href: "/rooms" }}

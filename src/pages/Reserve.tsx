@@ -5,7 +5,7 @@ import Seo from "../components/Seo";
 import SolidCta from "../components/SolidCta";
 import ReservationSentDialog from "../components/ReservationSentDialog";
 import { contact, pageSeo } from "../data/site";
-import { findRoom, rooms, roomPhotos, roomCover } from "../data/rooms";
+import { breakfastNote, findRoom, rooms, roomPhotos, roomCover } from "../data/rooms";
 
 // Every room on the Rooms page, by the name shown there and in page order,
 // read from the same data (data/rooms.ts), so the two never drift apart.
@@ -386,6 +386,7 @@ export default function Reserve() {
               <p className="mt-4 text-small text-[var(--color-text-secondary)]">
                 {contact.checkIn} &nbsp;/&nbsp; {contact.checkOut}
               </p>
+              <p className="mt-4 text-small text-[var(--color-text-secondary)]">{breakfastNote}</p>
             </div>
           </div>
         </div>

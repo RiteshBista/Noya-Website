@@ -195,7 +195,7 @@ export const SHOW_UNCONFIRMED_FIELDS = false;
 export const UNCONFIRMED_LABEL = "To be confirmed";
 
 /** Supplied by the client on the Rooms page; applies to every room. */
-export const breakfastNote = "Breakfast is included, served in the courtyard in fair weather.";
+export const breakfastNote = "Breakfast is not included in the room rate.";
 
 export const allRooms: readonly Room[] = [
   {

@@ -1,4 +1,6 @@
 import Seo from "../components/Seo";
+import { breakfastNote } from "../data/rooms";
+import { petPolicy } from "../data/site";
 
 function LegalPage({
   title,
@@ -66,8 +68,9 @@ export function Terms() {
       </p>
       <p>
         Check-in is from 11:00 and check-out is by 10:00 PM, unless otherwise arranged in advance.
-        Rates, availability, and house policies are confirmed at the time of booking.
+        Rates, availability, and house policies are confirmed at the time of booking. {breakfastNote}
       </p>
+      <p>{petPolicy}</p>
       <p>
         Content on this website, including text, photography, and design, belongs to NOYA and may not be
         reproduced without permission.
