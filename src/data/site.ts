@@ -957,7 +957,7 @@ export const beirut = {
   name: "Beirut",
   category: "Lebanese Cuisine",
   tagline: "Lebanese cuisine, inside the NOYA building.",
-  hours: "Opening Hours: 12:00 PM – 9:30 PM | Last Food Order: 9:00 PM.",
+  hours: "Opening Hours: 12:00 PM – 10:00 PM | Last Food Order: 9:00 PM.",
   description:
     "Beirut brings Levantine cooking to Gairidhara: mezze built for sharing, dishes from an open kitchen, and a room that doesn't rush a meal.",
   experience:
