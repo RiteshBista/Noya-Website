@@ -15,7 +15,7 @@ export default function FinalCta() {
         heading={
           <>
             <span className="block">Ready to stay?</span>
-            <span className="block">Or still exploring the house?</span>
+            <span className="block">Let the rest and relaxitation begin.</span>
           </>
         }
         action={{ label: "Book a Stay", href: contact.phoneHref }}
