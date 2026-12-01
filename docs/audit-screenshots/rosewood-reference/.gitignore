@@ -1,0 +1,4 @@
+# Third-party screenshots (Rosewood) for internal audit reference only.
+# Never commit or publish them.
+*
+!.gitignore
