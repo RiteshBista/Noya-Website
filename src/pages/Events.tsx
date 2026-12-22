@@ -7,27 +7,20 @@ import { contact, pageSeo } from "../data/site";
 import ResponsiveImage from "../components/ResponsiveImage";
 import InlineVideo from "../components/InlineVideo";
 import EdgeCarousel from "../components/EdgeCarousel";
-// Descriptions say only what each photograph shows (no named festival —
-// see the "event-gallery-2" note in data/media.ts). Performances and
-// dinners are interleaved so the grid reads as the range of gatherings the
-// house hosts, not one evening repeated. With four dance frames to two
-// dinners, dances must meet somewhere round the loop; the two gold-costumed
-// frames (dusk, courtyard) are kept apart. The acoustic set moved to the
-// Event Types grid, so it isn't shown twice.
+// Cultural performances and course meals alternate in the existing carousel.
 const eventGallery = [
   { src: "/images/masked-dance-courtyard-dusk.jpg", alt: "A masked dancer in a gold costume performing in NOYA's courtyard at dusk", title: "Indra Jatra Celebration at NOYA" },
+  { src: "/images/dinner-course-fish-citrus-salad.jpg", alt: "A plated dinner course at NOYA: seared fish on a golden sauce, with salad served in a hollowed orange", title: "Course Meals at NOYA" },
   { src: "/images/masked-dance-gold-costume-courtyard.jpg", alt: "A masked dance performed for guests in NOYA's courtyard", title: "Indra Jatra Celebration at NOYA" },
+  { src: "/images/dinner-dessert-tart-creme-brulee.jpg", alt: "A dessert course at NOYA: lattice tart with fresh berries beside creme brulee", title: "Course Meals at NOYA" },
   { src: "/images/masked-dancer-blue-costume-garland.jpg", alt: "A masked dancer in ceremonial dress performing in NOYA's courtyard, accompanied by musicians", title: "Indra Jatra Celebration at NOYA" },
+  { src: "/images/dumplings-syringe-tableside.jpg", alt: "Dumplings finished tableside at NOYA", title: "Course Meals at NOYA" },
   { src: "/images/masked-dance-before-seated-child-red-scarves.jpg", alt: "A masked dancer performing before a child seated in ceremonial dress in NOYA's courtyard", title: "Indra Jatra Celebration at NOYA" },
-  { src: "/images/dinner-course-fish-citrus-salad.jpg", alt: "A plated dinner course at NOYA: seared fish on a golden sauce, with a salad served in a hollowed orange", title: "Course Meals at NOYA" },
-  { src: "/images/dinner-dessert-tart-creme-brulee.jpg", alt: "A dessert course at NOYA: a lattice tart with fresh berries beside a crème brûlée", title: "Course Meals at NOYA" },
 ];
 
 const joblyPhotos = [
   { src: "/images/evening-gathering-guests-smiling.jpg", alt: "Jobly Rhodes with a guest at an evening gathering at NOYA", position: "50% 50%" },
   { src: "/images/evening-gathering-guests-in-courtyard.jpg", alt: "Three men together at an evening gathering in NOYA's courtyard", position: "50% 25%" },
-  { src: "/images/courtyard-acoustic-concert.jpg", alt: "Two acoustic guitarists performing for a seated courtyard audience", position: "50% 48%" },
-  { src: "/images/dumplings-syringe-tableside.jpg", alt: "A meal being finished tableside at NOYA", position: "50% 48%" },
   { src: "/images/evening-gathering-guests-by-the-bar.jpg", alt: "Visitors gathering in NOYA's courtyard beside the lit bar", position: "48% 25%" },
   { src: "/images/evening-gathering-guests-conversation.jpg", alt: "Two visitors in conversation beside NOYA's turquoise courtyard wall", position: "50% 25%" },
 ];
@@ -119,32 +112,59 @@ export default function Events() {
 
       <section id="gatherings" className="relative bg-[var(--color-background-secondary)] border-y border-[var(--color-border)] py-section px-6 md:px-10 lg:flex lg:min-h-[calc(100dvh-var(--nav-height,76px))] lg:flex-col lg:py-8">
         <div className="mx-auto w-full max-w-page lg:w-[90%] lg:max-w-none lg:flex lg:flex-1 lg:flex-col">
-          <div className="mb-10 md:mb-12 max-w-3xl lg:mb-4 lg:max-w-none">
-            <span className="eyebrow">Guests</span>
-            <h2 className="mt-4 font-display text-heading text-[var(--color-text)] lg:mt-2">
-              Jonty Rhodes First Visit to Nepal Before NPL
-            </h2>
+          <div className="mb-8 grid grid-cols-1 gap-6 md:gap-8 lg:mb-6 lg:grid-cols-5 lg:items-start lg:gap-12">
+            <div className="lg:col-span-2">
+              <span className="eyebrow">Guests</span>
+              <h2 className="mt-4 max-w-[15ch] font-display text-heading text-[var(--color-text)]">
+                Jonty Rhodes' First Visit to Nepal Before NPL
+              </h2>
+            </div>
+            <div className="w-full space-y-4 text-body leading-relaxed text-[var(--color-text-secondary)] lg:col-span-3">
+              <p>
+                NOYA was honoured to host a spectacular gathering celebrating the rise of Nepalese cricketing stars, bringing together two distinguished names in international cricket: Jonty Rhodes, the legendary South African cricketer widely regarded as one of the greatest fielders in the history of the game, and Ryan Maron, an internationally respected high-performance cricket coach who has worked with the West Indies and Afghanistan national teams. Ryan is also the founder of the Cricket School of Excellence and has played an important role in developing young cricketing talent internationally.
+              </p>
+              <p>
+                The event, part of the Rise of the Cricketing Stars initiative, was a memorable celebration of sporting excellence, inspiration and the future of cricket in Nepal. NOYA was delighted to provide its distinctive heritage setting for this prestigious gathering, bringing together sporting legends, cricket enthusiasts and prominent personalities for a remarkable occasion.
+              </p>
+            </div>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-5 lg:min-h-[420px] lg:flex-1 lg:auto-rows-fr lg:gap-5">
-            {joblyPhotos.map((photo, index) => (
-              <div
-                key={photo.src}
-                className={`relative overflow-hidden bg-[var(--color-background-dark)] ${
-                  index === 0
-                    ? "aspect-[4/3] sm:col-span-2 lg:col-span-2 lg:row-span-2 lg:aspect-[3/2]"
-                    : "aspect-[4/3] lg:aspect-auto"
-                }`}
-              >
+          <div className="grid grid-cols-1 gap-4 md:gap-5 lg:gap-6">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:gap-5 lg:h-[clamp(360px,30vw,440px)] lg:grid-cols-[1.2fr_1fr] lg:gap-6">
+              <div className="relative aspect-[4/3] overflow-hidden bg-[var(--color-background-dark)] sm:col-span-2 lg:col-span-1 lg:aspect-auto">
                 <ResponsiveImage
-                  src={photo.src}
-                  sizes={index === 0 ? "(min-width: 1280px) 700px, (min-width: 1024px) 58vw, 100vw" : "(min-width: 1280px) 420px, (min-width: 1024px) 40vw, (min-width: 640px) 50vw, 100vw"}
-                  alt={photo.alt}
+                  src={joblyPhotos[0].src}
+                  sizes="(min-width: 1280px) 760px, (min-width: 1024px) 65vw, 100vw"
+                  alt={joblyPhotos[0].alt}
                   loading="lazy"
                   className="absolute inset-0 h-full w-full object-cover"
-                  style={{ objectPosition: photo.position }}
+                  style={{ objectPosition: joblyPhotos[0].position }}
                 />
               </div>
-            ))}
+              <div className="relative aspect-[4/3] overflow-hidden bg-[var(--color-background-dark)] sm:col-span-2 sm:aspect-[3/2] lg:col-span-1 lg:aspect-auto">
+                <ResponsiveImage
+                  src={joblyPhotos[1].src}
+                  sizes="(min-width: 1280px) 520px, (min-width: 1024px) 45vw, 100vw"
+                  alt={joblyPhotos[1].alt}
+                  loading="lazy"
+                  className="absolute inset-0 h-full w-full object-cover"
+                  style={{ objectPosition: joblyPhotos[1].position }}
+                />
+              </div>
+            </div>
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 md:gap-5 lg:grid-cols-2 lg:gap-6">
+              {joblyPhotos.slice(2).map((photo) => (
+                <div key={photo.src} className="relative aspect-[4/3] overflow-hidden bg-[var(--color-background-dark)] sm:aspect-[3/2]">
+                  <ResponsiveImage
+                    src={photo.src}
+                    sizes="(min-width: 1280px) 420px, (min-width: 1024px) 30vw, (min-width: 640px) 50vw, 100vw"
+                    alt={photo.alt}
+                    loading="lazy"
+                    className="absolute inset-0 h-full w-full object-cover"
+                    style={{ objectPosition: photo.position }}
+                  />
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
