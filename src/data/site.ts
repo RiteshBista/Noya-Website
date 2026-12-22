@@ -719,10 +719,9 @@ export const navEntries: NavEntry[] = [
       {
         heading: "On this page",
         links: [
-          { label: "The Setting", href: "/events#setting" },
-          { label: "Event Types", href: "/events#gatherings" },
+          { label: "Sofar Sound", href: "/events#setting" },
+          { label: "Guests", href: "/events#gatherings" },
           { label: "Spaces", href: "/events#celebrations" },
-          { label: "Guests", href: "/events#guests" },
           { label: "Gallery", href: "/events#gallery" },
           { label: "Enquire", href: "/events#enquire" },
         ],
@@ -909,29 +908,6 @@ export const navigationMenu: NavGroup[] = [
       { label: "Gatherings", href: "/events#gatherings" },
       { label: "Celebrations", href: "/events#celebrations" },
     ],
-  },
-];
-
-export const eventTypes = [
-  {
-    title: "Artist Talks",
-    body: "Small, seated conversations held in the drawing room, kept intimate by design.",
-  },
-  {
-    title: "Poetry Readings",
-    body: "Quiet evenings of readings, usually around the courtyard or library.",
-  },
-  {
-    title: "Book Launches",
-    body: "A house-scaled setting for launches that call for atmosphere over capacity.",
-  },
-  {
-    title: "Film Screenings",
-    body: "Curated screenings for a small, seated audience.",
-  },
-  {
-    title: "Slow Dinners",
-    body: "Seated dinners in the courtyard or drawing room, planned around the kitchen's pace rather than a set menu.",
   },
 ];
 

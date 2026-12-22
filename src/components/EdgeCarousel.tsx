@@ -238,7 +238,6 @@ export default function EdgeCarousel({
     };
   }, [items]);
 
-  const hasCaptions = items.some((item) => item.title || item.body);
   // Three copies: the middle one is the real gallery, the outer two only
   // make the loop seamless.
   const copies = [0, 1, 2];
@@ -284,13 +283,15 @@ export default function EdgeCarousel({
                     className="absolute inset-0 h-full w-full object-cover select-none"
                     style={item.position ? { objectPosition: item.position } : undefined}
                   />
+                  {item.title && (
+                    <>
+                      <div className="absolute inset-0 bg-gradient-to-t from-[var(--color-background-dark)]/90 via-[var(--color-background-dark)]/10 to-transparent" />
+                      <div className="absolute bottom-0 left-0 p-5 md:p-6">
+                        <h3 className="font-display text-title text-[var(--color-text-on-dark)]">{item.title}</h3>
+                      </div>
+                    </>
+                  )}
                 </div>
-                {hasCaptions && (
-                  <figcaption className="pt-4 pr-4 min-h-[7.5rem]">
-                    {item.title && <h3 className="font-display text-title text-[var(--color-text)]">{item.title}</h3>}
-                    {item.body && <p className="mt-1 text-caption text-[var(--color-text-secondary)]">{item.body}</p>}
-                  </figcaption>
-                )}
               </figure>
             );
           }),

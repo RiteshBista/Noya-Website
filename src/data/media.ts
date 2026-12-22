@@ -308,7 +308,7 @@ export const mediaManifest: MediaItem[] = [
     id: "courtyard-acoustic-set",
     title: "Acoustic set in the courtyard (phone video, 464×832, 21s)",
     type: "video",
-    section: "Events (The Setting)",
+    section: "Events (Sofar Sound)",
     localPath: "/videos/courtyard-acoustic-set.mp4 (poster: /images/courtyard-acoustic-set-poster.jpg, frame 0)",
     rights: "A",
     alt: "A guitarist playing an acoustic set in NOYA's courtyard, filmed from above the audience",
