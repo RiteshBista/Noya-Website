@@ -75,7 +75,7 @@ export default function Events() {
       />
 
       <section id="setting" className="relative bg-[var(--color-background)] py-section px-6 md:px-10">
-        <div className="mx-auto max-w-page grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center">
+        <div className="mx-auto max-w-page grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-start">
           <div className="md:col-span-7">
             <span className="eyebrow">Sofar Sound</span>
             <h2 className="mt-4 font-display text-heading text-[var(--color-text)]">
@@ -111,7 +111,7 @@ export default function Events() {
       </section>
 
       <section id="gatherings" className="relative bg-[var(--color-background-secondary)] border-y border-[var(--color-border)] py-section px-6 md:px-10 lg:flex lg:min-h-[calc(100dvh-var(--nav-height,76px))] lg:flex-col lg:py-8">
-        <div className="mx-auto w-full max-w-page lg:w-[90%] lg:max-w-none lg:flex lg:flex-1 lg:flex-col">
+        <div className="mx-auto w-full max-w-page lg:flex lg:flex-1 lg:flex-col">
           <div className="mb-8 grid grid-cols-1 gap-6 md:gap-8 lg:mb-6 lg:grid-cols-5 lg:items-start lg:gap-12">
             <div className="lg:col-span-2">
               <span className="eyebrow">Guests</span>
@@ -170,7 +170,7 @@ export default function Events() {
       </section>
 
       <section id="celebrations" className="relative bg-[var(--color-background)] py-section px-6 md:px-10">
-        <div className="mx-auto max-w-page grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-center">
+        <div className="mx-auto max-w-page grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-start">
           {/* The courtyard itself, by day: one of the spaces the text
               offers (its night photograph now opens the page as the hero).
               A wide frame in the wider column. */}
