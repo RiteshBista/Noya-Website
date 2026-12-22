@@ -170,31 +170,33 @@ export default function Events() {
       </section>
 
       <section id="celebrations" className="relative bg-[var(--color-background)] py-section px-6 md:px-10">
-        <div className="mx-auto max-w-page grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-start">
-          {/* The courtyard itself, by day: one of the spaces the text
-              offers (its night photograph now opens the page as the hero).
-              A wide frame in the wider column. */}
-          <div className="md:col-span-7">
-            <div className="relative aspect-[3/2] overflow-hidden bg-[var(--color-background-dark)]">
-              <ResponsiveImage
-                src="/images/courtyard.jpg"
-                sizes="(min-width: 1280px) 720px, (min-width: 768px) 58vw, 100vw"
-                coverAspect={3 / 2}
-                alt="NOYA's courtyard by day: cushioned chairs and a glass table among plants under a glasshouse roof"
-                loading="lazy"
-                className="h-full w-full object-cover"
-              />
+        <div className="mx-auto w-full max-w-page">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 items-start">
+            {/* The courtyard itself, by day: one of the spaces the text
+                offers (its night photograph now opens the page as the hero).
+                A wide frame in the wider column. */}
+            <div className="md:col-span-7">
+              <div className="relative aspect-[3/2] overflow-hidden bg-[var(--color-background-dark)]">
+                <ResponsiveImage
+                  src="/images/courtyard.jpg"
+                  sizes="(min-width: 1280px) 720px, (min-width: 768px) 58vw, 100vw"
+                  coverAspect={3 / 2}
+                  alt="NOYA's courtyard by day: cushioned chairs and a glass table among plants under a glasshouse roof"
+                  loading="lazy"
+                  className="h-full w-full object-cover"
+                />
+              </div>
             </div>
-          </div>
-          <div className="md:col-span-5">
-            <span className="eyebrow">Spaces</span>
-            <h2 className="mt-4 font-display text-heading text-[var(--color-text)]">
-              The courtyard, the library, the drawing room.
-            </h2>
-            <p className="mt-6 text-body text-[var(--color-text-secondary)] max-w-md">
-              Depending on the season and the size of the gathering, NOYA can offer the courtyard, the library bar, or the drawing room. Each keeps its own atmosphere rather than
-              being converted for the occasion.
-            </p>
+            <div className="md:col-span-5">
+              <span className="eyebrow">Spaces</span>
+              <h2 className="mt-4 font-display text-heading text-[var(--color-text)]">
+                The courtyard, the library, the drawing room.
+              </h2>
+              <p className="mt-6 text-body text-[var(--color-text-secondary)] max-w-md">
+                Depending on the season and the size of the gathering, NOYA can offer the courtyard, the library bar, or the drawing room. Each keeps its own atmosphere rather than
+                being converted for the occasion.
+              </p>
+            </div>
           </div>
         </div>
       </section>
