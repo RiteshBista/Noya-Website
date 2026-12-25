@@ -16,6 +16,7 @@ const Events = lazy(() => import("./pages/Events"));
 const Restaurant = lazy(() => import("./pages/Restaurant"));
 const LocalArtisan = lazy(() => import("./pages/LocalArtisan"));
 const TravelTour = lazy(() => import("./pages/TravelTour"));
+const TattooStudio = lazy(() => import("./pages/TattooStudio"));
 const Reserve = lazy(() => import("./pages/Reserve"));
 const Art = lazy(() => import("./pages/Art"));
 const History = lazy(() => import("./pages/History"));
@@ -63,6 +64,7 @@ export default function App() {
             <Route path="/restaurant" element={<Restaurant />} />
             <Route path="/local-artisan" element={<LocalArtisan />} />
             <Route path="/travel-tour" element={<TravelTour />} />
+            <Route path="/tattoo-studio" element={<TattooStudio />} />
             <Route path="/reserve" element={<Reserve />} />
             <Route path="/privacy" element={<Privacy />} />
             <Route path="/terms" element={<Terms />} />
