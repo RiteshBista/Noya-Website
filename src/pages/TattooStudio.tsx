@@ -101,7 +101,7 @@ export default function TattooStudio() {
             </div>
           </div>
           <div
-            className={`${rightCol} border-t border-[var(--color-border)] pt-10 lg:border-t-0 lg:border-l lg:pt-3 [&>p]:max-w-[38rem] [&>p]:text-body [&>p]:text-[var(--color-text-secondary)] [&>p+p]:mt-6`}
+            className={`${rightCol} border-t border-[var(--color-border)] pt-10 lg:border-t-0 lg:border-l lg:pt-3 [&>p]:text-body [&>p]:text-[var(--color-text-secondary)] [&>p+p]:mt-6`}
           >
             <p>
               Each of the independent businesses NOYA introduces brings a craft of its own: Lebanese
@@ -195,7 +195,7 @@ export default function TattooStudio() {
             </h2>
           </div>
           <div className={`${rightCol} lg:pb-2`}>
-            <p className="max-w-[38rem] text-body text-[var(--color-text-secondary)]">
+            <p className="text-body text-[var(--color-text-secondary)]">
               Hideaway by Tattoo Biz publishes its tattoo work and the life of the studio on
               Instagram.
             </p>
