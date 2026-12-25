@@ -593,5 +593,8 @@ export const imageVariants: Record<string, { w: readonly number[]; ar: number }>
   "presidential2": { w: [480, 720], ar: 1.3309 },
   "presidential3": { w: [480, 800, 1200], ar: 1.3699 },
   "presidential4": { w: [480, 800, 1200], ar: 1.3559 },
-  "presidential5": { w: [480, 800, 1200], ar: 1.3348 }
+  "presidential5": { w: [480, 800, 1200], ar: 1.3348 },
+  tattooimg1: { w: [480, 800, 1200, 1600, 2400], ar: 0.7226 },
+  tattooimg2: { w: [480, 800], ar: 0.8 },
+  tattooimg3: { w: [480, 800, 1200, 1493], ar: 0.7499 }
 };

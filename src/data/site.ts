@@ -805,6 +805,11 @@ export const navEntries: NavEntry[] = [
       cta: { label: "Discover Ananya Holidays", href: "/travel-tour" },
     },
   },
+  // A plain link until Hideaway's own photograph is supplied: a panel's
+  // feature column needs one, and no other menu's image fits a tattoo
+  // studio. With a photograph, give it a panel like the partners above
+  // (sections: Our Values, Our Studio, The Work, Book).
+  { type: "link", label: "Tattoo Studio", href: "/tattoo-studio" },
 ];
 
 export type NavGroup = {
@@ -1001,6 +1006,83 @@ export const ananyaHolidays = {
   logo: "ananya-holidays-logo.png",
 };
 
+/**
+ * Tattoo Studio: Hideaway by Tattoo Biz. The values statement is the
+ * client's own text, kept word for word and in its original order (the
+ * page sets it as a lead line, three ruled values and a closing statement).
+ * No address, hours, prices, services or artists are given: none were
+ * supplied, so none are shown.
+ *
+ * Media: the studio's own logo and hero film (both client-supplied). No
+ * artwork photographs yet: once there are, add them to public/images/, run
+ * scripts/gen-image-variants.mjs, and fill `gallery`; the page lays it out.
+ */
+export const hideaway = {
+  eyebrow: "Tattoo Studio",
+  name: "Hideaway by Tattoo Biz",
+  category: "Tattoo Studio",
+  tagline: "A space built on mutual respect, artistic freedom and inclusivity.",
+  values: {
+    lead:
+      "We believe that art has no boundaries, and everyone deserves to feel welcome, respected, and comfortable expressing themselves through it.",
+    points: [
+      {
+        title: "Individuality",
+        body: "We are committed to fostering a professional, inclusive and respectful environment where creativity is celebrated and individuality is embraced.",
+      },
+      {
+        title: "Inclusivity",
+        body: "We welcome people from all walks of life, regardless of gender, sexuality, disability, ethnicity, race or background.",
+      },
+      {
+        title: "Respect",
+        body: "We value diversity in all its forms and believe that every individual deserves equal respect, dignity, and freedom of expression.",
+      },
+    ],
+    closing:
+      "Our studio is a space built on mutual respect, artistic freedom and inclusivity where everyone is welcome.",
+  },
+  booking: {
+    heading: "Visit Us / Book Your Appointment",
+    description: "Visit us or book an appointment with our expert today.",
+    whatsappDisplay: "+977 9851186628",
+    whatsappHref: "https://wa.me/9779851186628",
+    label: "Book an Appointment",
+  },
+  instagram: "https://www.instagram.com/hideaway_by_tattoobiz/",
+  instagramHandle: "@hideaway_by_tattoobiz",
+  /** Black script wordmark on a transparent 600×600 canvas; the lettering
+   * fills rows 188–380, so frames crop to a 13:5 band around it. */
+  logo: "/images/hideaway.png",
+  /** 720×1280 portrait, 16.5s, H.264 + AAC, faststart. The file name (with
+   * its "@" and two spaces) is kept as supplied, so it is URL-encoded. */
+  heroVideo: encodeURI("/videos/@hideaway_by_tattoobiz  Kathmandu.mp4"),
+  /** The Work gallery: three portfolio photographs supplied by the studio
+   * (public/images/tattooimg1–3.jpeg), shown left to right in this order.
+   * `position` frames each in the gallery's 4:5 crop so the artwork's focal
+   * point (the face in each piece) stays in view. */
+  gallery: [
+    {
+      // 3332×4611 (0.72): cropped top and bottom, centred on the face.
+      src: "/images/tattooimg1.jpeg",
+      alt: "A black-and-grey full back tattoo: a wrathful face with bulging eyes and fangs, surrounded by swirling smoke and cloud forms",
+      position: "50% 45%",
+    },
+    {
+      // 800×1000: exactly 4:5, so shown whole.
+      src: "/images/tattooimg2.jpeg",
+      alt: "A black-and-grey back tattoo of Shiva in profile, eyes closed, a crescent moon in his hair and a serpent at his throat",
+      position: "50% 50%",
+    },
+    {
+      // 1493×1991 (0.75): a slight crop, holding the face and third eye.
+      src: "/images/tattooimg3.jpeg",
+      alt: "A black-and-grey tattoo of Kali on an arm: a third eye, wide eyes, fangs and an outstretched tongue, framed by curling hair",
+      position: "50% 40%",
+    },
+  ] as { src: string; alt: string; position: string }[],
+};
+
 export type PageSeo = {
   title: string;
   description: string;
@@ -1067,5 +1149,11 @@ export const pageSeo: Record<string, PageSeo> = {
     description:
       "Discover Kathmandu Valley heritage, traditional Nepali crafts, historic temples, and journeys beyond the capital while staying at NOYA, a heritage boutique hotel in Kathmandu.",
     path: "/travel-tour",
+  },
+  tattooStudio: {
+    title: "Hideaway by Tattoo Biz | Tattoo Studio | NOYA",
+    description:
+      "Discover Hideaway by Tattoo Biz through NOYA: a tattoo studio built on mutual respect, artistic freedom and inclusivity, where everyone is welcome. Book an appointment on WhatsApp.",
+    path: "/tattoo-studio",
   },
 };
