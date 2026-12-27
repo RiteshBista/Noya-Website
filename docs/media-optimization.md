@@ -38,7 +38,7 @@ The current file is already efficient. Meaningful savings would cost visible qua
 
 ### Home hero carousel clips
 
-The Home hero (`src/components/Hero.tsx`) cycles five films, each cut from a page's own hero film. The source films are unchanged and still used by their pages. Every clip is H.264 High, yuv420p, faststart. Each poster is the clip's frame 0, shown only under reduced motion or if the clip fails to load.
+The Home hero (`src/components/Hero.tsx`) cycles six films, each cut from (or the same as) a page's own hero film. The source films are unchanged and still used by their pages. Every clip is H.264 High, yuv420p, faststart. Each poster is the clip's frame 0, shown only under reduced motion or if the clip fails to load.
 
 | Slide | File | Source and cut | Length |
 |---|---|---|---|
@@ -47,8 +47,9 @@ The Home hero (`src/components/Hero.tsx`) cycles five films, each cut from a pag
 | Restaurant | `restaurant-hero-22s.mp4` (720×1280) | `beirut-video.mp4` 0–22.208s, stream copy: all the food footage, ending at the cut to the white Beirut card. | 22.208s |
 | Local Artisan | `local-artisan-hero-25s.mp4` (1276×720) | `ameya-video.mp4` 15.474–30.948s (torch, shaping), a 0.5s crossfade, then 35.327–45.353s (beading, the finished bangle). Converted from 23.976 to 24 fps so 600 frames are exactly 25s. CRF 23 (SSIM 0.994). | 25.000s |
 | Travel & Tour | `src/assets/ananya-holidays-videos.mp4`, imported directly | The whole film: one continuous 24.1s time-lapse. | 24.133s |
+| Tattoo Studio | `@hideaway_by_tattoobiz  Kathmandu.mp4` (720×1280), the page's own file | The whole film, as supplied (1.7 MB). | 16.400s |
 
-Restaurant and Travel & Tour are shorter than 25s because those films have no more usable footage. They were not padded, slowed, or looped to reach 25s. Longer source footage would allow full 25s cuts. Events and Restaurant are portrait films, so wide screens show a band of each frame (Events at `object-[50%_30%]`, as on its page).
+Restaurant, Travel & Tour and Tattoo Studio are shorter than 25s because those films have no more usable footage. They were not padded, slowed, or looped to reach 25s. Longer source footage would allow full 25s cuts. Events, Restaurant and Tattoo Studio are portrait films, so wide screens show a band of each frame (Events at `object-[50%_30%]`, as on its page).
 
 Re-encodes used `-c:v libx264 -preset slow -crf 23 -profile:v high -pix_fmt yuv420p -c:a aac -b:a 128k -movflags +faststart`, with a 0.3s fade in and 0.4s fade out on the audio at the loop seam.
 
