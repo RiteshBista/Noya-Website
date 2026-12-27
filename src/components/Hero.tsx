@@ -9,7 +9,7 @@ import ArrowLink from "./ArrowLink";
 import ResponsiveImage from "./ResponsiveImage";
 import HeroScrim, { type HeroScrimStrength } from "./HeroScrim";
 import { loaderRemainingSeconds } from "./loaderTiming";
-import { beirut } from "../data/site";
+import { beirut, hideaway } from "../data/site";
 import beirutLogo from "../assets/beirut_logo.jpg";
 // The wordmark from ameya_logo.jpg with its black ground made transparent
 // (Home hero only; the Local Artisan page keeps the original file).
@@ -21,15 +21,15 @@ import ananyaVideo from "../assets/ananya-holidays-videos.mp4";
 const ease = [0.16, 1, 0.3, 1] as const;
 
 /**
- * Five slides: the Home film, then the hero film of four pages, each with
+ * Six slides: the Home film, then the hero film of five pages, each with
  * a short invitation to that page (the page's own scrim and framing).
- * The three partner slides carry the partner's own logo, small, above the
- * text: none of the supplied logos has a transparent version, so each is
- * kept to one modest height (no frame or shadow) and the film stays the
- * subject. Restaurant's heading is the logo, so its text heading is
+ * The four partner slides carry the partner's own logo, small, above the
+ * text: each is kept to a modest height (no frame or shadow) and the film
+ * stays the subject. Restaurant's heading is the logo, so its text heading is
  * screen-reader only.
  * The clips are 25s edits of the page films (Restaurant 22.2s and Travel &
- * Tour 24.1s: all the usable footage those films have); see
+ * Tour 24.1s: all the usable footage those films have), and Tattoo Studio
+ * plays its page's 16.4s film whole; see
  * docs/media-optimization.md.
  */
 type Slide = {
@@ -46,8 +46,8 @@ type Slide = {
   title?: string;
   /** Keep `title` for screen readers only (the logo stands in for it). */
   titleHidden?: boolean;
-  /** The partner's logo, linked to `cta.to`. `frame` sets its displayed size (each frame matches its logo's proportions). */
-  logo?: { src: string; label: string; frame: string; sizes: string };
+  /** The partner's logo, linked to `cta.to`. `frame` sets its displayed size (each frame matches its logo's proportions). `imageClassName` adjusts the artwork inside it. */
+  logo?: { src: string; label: string; frame: string; sizes: string; imageClassName?: string };
   subtitle?: string;
   cta?: { label: string; to: string };
 };
@@ -113,7 +113,7 @@ const slides: Slide[] = [
     src: ananyaVideo,
     poster: "/images/travel-tour-hero-poster.jpg",
     // The supplied film carries no audio track (Chrome decodes 0 audio
-    // bytes from it; the other four slides all have sound).
+    // bytes from it; the other slides all have sound).
     silent: true,
     scrim: "light",
     // Whole, at its own 223×108 proportions (2.065:1).
@@ -122,6 +122,32 @@ const slides: Slide[] = [
     title: "Discover Nepal, One Journey at a Time",
     subtitle: "Explore the places, culture, and landscapes beyond Kathmandu.",
     cta: { label: "Explore Travel & Tour", to: "/travel-tour" },
+  },
+  {
+    key: "tattoo-studio",
+    label: "Tattoo Studio",
+    // The Tattoo Studio page's own film, whole (1.7 MB, no end card).
+    src: hideaway.heroVideo,
+    poster: "/images/tattoo-studio-hero-poster.jpg",
+    // Portrait film: on wide screens, a band slightly above centre keeps
+    // the artists and their work in frame.
+    videoClassName: "object-[50%_40%]",
+    // The footage is already dark behind the text.
+    scrim: "light",
+    // Black script on a transparent square canvas: shown white for the dark
+    // film, and cropped (3:1) to the lettering. Wider than the other logos,
+    // as its strokes are hairline-thin.
+    logo: {
+      src: hideaway.logo,
+      label: "Explore Hideaway by Tattoo Biz",
+      frame: "h-16 w-48 md:h-[4.67rem] md:w-56",
+      sizes: "224px",
+      imageClassName: "object-[50%_46%] brightness-0 invert",
+    },
+    eyebrow: "Ink & Individuality",
+    title: "Where Art Meets Identity.",
+    subtitle: "Discover a space where creativity, self-expression, and meaningful tattoo artistry come together.",
+    cta: { label: "Explore Tattoo Studio", to: "/tattoo-studio" },
   },
 ];
 
@@ -332,7 +358,7 @@ export default function Hero() {
                     src={slide.logo.src}
                     sizes={slide.logo.sizes}
                     alt=""
-                    className="h-full w-full object-cover"
+                    className={`h-full w-full object-cover ${slide.logo.imageClassName ?? ""}`}
                   />
                 </Link>
               </motion.div>

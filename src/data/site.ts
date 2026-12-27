@@ -632,7 +632,7 @@ export const navEntries: NavEntry[] = [
   // its own (one gallery; "six rooms, no two alike"), so its list points to
   // the existing places that show them instead.
   //
-  // navEntries is defined above beirut, ameyaStudio and ananyaHolidays, so
+  // navEntries is defined above beirut, ameyaStudio, ananyaHolidays and hideaway, so
   // their names and taglines are copied here rather than referenced (a
   // reference would read them before they are initialised).
   {
@@ -805,11 +805,31 @@ export const navEntries: NavEntry[] = [
       cta: { label: "Discover Ananya Holidays", href: "/travel-tour" },
     },
   },
-  // A plain link until Hideaway's own photograph is supplied: a panel's
-  // feature column needs one, and no other menu's image fits a tattoo
-  // studio. With a photograph, give it a panel like the partners above
-  // (sections: Our Values, Our Studio, The Work, Book).
-  { type: "link", label: "Tattoo Studio", href: "/tattoo-studio" },
+  {
+    type: "panel",
+    label: "Tattoo Studio",
+    href: "/tattoo-studio",
+    groups: [
+      {
+        heading: "On this page",
+        links: [
+          { label: "Our Values", href: "/tattoo-studio#values" },
+          { label: "Our Studio", href: "/tattoo-studio#philosophy" },
+          { label: "The Work", href: "/tattoo-studio#work" },
+          { label: "Book Your Appointment", href: "/tattoo-studio#visit" },
+        ],
+      },
+    ],
+    feature: {
+      image: "/images/tattooimg2.jpeg",
+      imageAlt: "A black-and-grey back tattoo of Shiva in profile, eyes closed, a crescent moon in his hair",
+      // Portrait artwork in a landscape frame: holds the crescent and the face.
+      imagePosition: "50% 5%",
+      title: "Art Without Boundaries",
+      body: "A space built on mutual respect, artistic freedom and inclusivity.",
+      cta: { label: "Discover Hideaway", href: "/tattoo-studio" },
+    },
+  },
 ];
 
 export type NavGroup = {
